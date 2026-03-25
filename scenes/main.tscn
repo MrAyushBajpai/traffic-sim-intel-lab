@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://wt2bewi7qco0"]
+
+[ext_resource type="Script" uid="uid://ci02dfbep7dxw" path="res://scripts/traffic_light.gd" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://bku2jcnmi3q6m" path="res://scripts/simulation_manager.gd" id="1_o5qli"]
+
+[node name="Main" type="Node2D" unique_id=371483554]
+
+[node name="Road" type="Sprite2D" parent="." unique_id=815745432]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1034135447]
+
+[node name="Vehicles" type="Node2D" parent="." unique_id=901249059]
+
+[node name="TrafficLight" type="Node2D" parent="." unique_id=1586273341]
+script = ExtResource("1_0wfyh")
+
+[node name="SimulationManager" type="Node" parent="." unique_id=1526000386]
+script = ExtResource("1_o5qli")
